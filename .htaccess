@@ -43,7 +43,6 @@ ErrorDocument 404 /404.html
     RewriteRule ^whats-on/[23]/?$ /whats-on [R=301,L]
     RewriteRule ^(bbq-bottomless-brunch|bottomless-brunch-soho(-covent-garden)?|bottomless-brunch-dev)/?$ /bottomless-brunch [R=301,L]
     RewriteRule ^(sunday-feasts|whole-beast-board|bottomless-sundays|sunday-roast-new)/?$ /sunday-roast [R=301,L]
-    RewriteRule ^taco-tuesday-dev/?$ /taco-tuesday [R=301,L]
     RewriteRule ^monday-lunch-at-temper-city/?$ /temper-city [R=301,L]
     RewriteRule ^(pre-theatre-menu|12-burgers-fries-24-95-steak-frites)/?$ /temper-soho/menu [R=301,L]
     RewriteRule ^sourcing-the-best/?$ /our-meat [R=301,L]
@@ -64,6 +63,8 @@ ErrorDocument 404 /404.html
     RewriteRule ^temper-city-menu(\.html)?/?$ /temper-city/menu [R=301,L]
 
     # ---- Not on the new site (temporary redirects, so they can be restored) ----
+    # Taco Tuesday paused for the rest of 2026: restore taco-tuesday.html from git history and delete this line to bring it back
+    RewriteRule ^taco-tuesday(-dev)?(\.html)?/?$ /whats-on [R=302,L]
     RewriteRule ^(bbq|bar-bq-crabshack[a-z-]*|fonts)(\.html)?(/.*)?$ / [R=302,L]
     RewriteRule ^assets/(cs-[^/]+|temper-crabshack-menu\.pdf)(/.*)?$ / [R=302,L]
     RewriteRule ^cheap-eats/?$ /temper-soho [R=302,L]
