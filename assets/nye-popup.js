@@ -85,10 +85,10 @@
       '<div class="nyepop__in">' +
       '<p class="nyepop__k">Thursday 31 December · Soho</p>' +
       '<p class="nyepop__t">New Year’s <em>Eve.</em></p>' +
-      '<p class="nyepop__p">Champagne on arrival, 60-day-aged sirloin and chargrilled jumbo lobster, a cocktail to finish. <b>£135 a head</b>, or order à la carte.</p>' +
+      '<p class="nyepop__p">See the year out by the fire at temper Soho. Order from the full menu, or take the set menu at £135 a head with Champagne on arrival.</p>' +
       '<div class="nyepop__b">' +
       '<a class="fill" data-act="book" href="' + BOOK + '" target="_blank" rel="noopener">Book now</a>' +
-      '<a data-act="menu" href="' + ROOT + 'new-years-eve">See the menu</a>' +
+      '<a data-act="menu" href="' + ROOT + 'new-years-eve">See the menus</a>' +
       '</div></div></div>';
 
     // Leave room for the cookie bar, which sits at the bottom of the screen.
