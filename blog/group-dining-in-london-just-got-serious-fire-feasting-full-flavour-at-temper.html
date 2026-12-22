@@ -38,8 +38,8 @@
     <a href="../sunday-roast">Sunday Roast</a>
     <a href="../bottomless-brunch">Bottomless Brunch</a>
     <span class="has-sub"><a href="../whats-on">What's On</a><div class="mega"><div class="mega__in">
-      <div class="mega__intro"><div class="kicker"><svg><use href="#skull"/></svg> This week</div><h4>Reasons to <em>come in.</em></h4><div class="mega__links"><a href="../butchery-and-barbecue-masterclasses">Butchery masterclass</a><a href="../private-hire">Christmas &amp; parties</a><a href="../whats-on">All events</a></div></div>
-      <div class="mega__cards"><a class="mega__card" href="../bottomless-brunch"><img src="../assets/burger-fries.jpg" alt="" loading="lazy" /><span><b>Bottomless Brunch</b><small>Soho &amp; City · Saturdays · from £45</small></span></a><a class="mega__card" href="../sunday-roast"><img src="../assets/roast-gravy.jpg" alt="" loading="lazy" /><span><b>Sunday Roast</b><small>Soho · from £29.90</small></span></a><a class="mega__card" href="../lobster-steak-bottomless-brunch"><img src="../assets/lobster-overhead.jpg" alt="" loading="lazy" /><span><b>Lobster &amp; Steak Bottomless Brunch</b><small>City · Saturdays · from £70</small></span></a></div></div></div></span>
+      <div class="mega__intro"><div class="kicker"><svg><use href="#skull"/></svg> This week</div><h4>Reasons to <em>come in.</em></h4><div class="mega__links"><a href="../new-years-eve" data-nye>New Year's Eve</a><a href="../butchery-and-barbecue-masterclasses">Butchery masterclass</a><a href="../private-hire">Christmas &amp; parties</a><a href="../whats-on">All events</a></div></div>
+      <div class="mega__cards"><a class="mega__card" href="../new-years-eve" data-nye><img src="../assets/steak-champagne.jpg" alt="" loading="lazy" /><span><b>New Year's Eve</b><small>Soho · Thu 31 Dec · £135 set menu</small></span></a><a class="mega__card" href="../bottomless-brunch"><img src="../assets/burger-fries.jpg" alt="" loading="lazy" /><span><b>Bottomless Brunch</b><small>Soho &amp; City · Saturdays · from £45</small></span></a><a class="mega__card" href="../sunday-roast"><img src="../assets/roast-gravy.jpg" alt="" loading="lazy" /><span><b>Sunday Roast</b><small>Soho · from £29.90</small></span></a><a class="mega__card" href="../lobster-steak-bottomless-brunch"><img src="../assets/lobster-overhead.jpg" alt="" loading="lazy" /><span><b>Lobster &amp; Steak Bottomless Brunch</b><small>City · Saturdays · from £70</small></span></a></div></div></div></span>
     <a href="../private-hire">Private Hire</a>
   </div>
   <div style="display:flex;gap:14px;align-items:center">
@@ -51,7 +51,7 @@
   <div class="drawer__top"><img src="../assets/temper-logo.png" alt="temper" style="height:26px" /><button class="drawer__close" id="drawerClose">Close ✕</button></div>
   <div class="drawer__group"><h5>Restaurants</h5><a href="../temper-soho">Soho<small>25 Broadwick Street</small></a><a href="../temper-city">City<small>2 Angel Court, near Bank</small></a></div>
   <div class="drawer__group"><h5>Menus</h5><a href="../temper-soho/menu">Soho menu</a><a href="../temper-city/menu">City menu</a><a href="../feast-soho">Feast menus</a></div>
-  <div class="drawer__group"><h5>What's on</h5><a href="../bottomless-brunch">Bottomless Brunch</a><a href="../lobster-steak-bottomless-brunch">Lobster &amp; Steak Bottomless Brunch</a><a href="../sunday-roast">Sunday Roast</a><a href="../butchery-and-barbecue-masterclasses">Butchery masterclass</a></div>
+  <div class="drawer__group"><h5>What's on</h5><a href="../new-years-eve" data-nye>New Year's Eve<small>Soho · Thursday 31 December</small></a><a href="../bottomless-brunch">Bottomless Brunch</a><a href="../lobster-steak-bottomless-brunch">Lobster &amp; Steak Bottomless Brunch</a><a href="../sunday-roast">Sunday Roast</a><a href="../butchery-and-barbecue-masterclasses">Butchery masterclass</a></div>
   <div class="drawer__group"><h5>More</h5><a href="../our-meat">Our Meat</a><a href="../private-hire">Private Hire</a><a href="../who-we-are">About</a><a href="../contact-us">Contact</a></div>
   <div class="drawer__ctas"><a class="btn btn--ember" href="https://www.opentable.co.uk/r/temper-soho-reservations-london?restref=401976" target="_blank" rel="noopener"><span>Book Soho</span><span class="arr">→</span></a><a class="btn btn--ink" href="https://www.opentable.co.uk/restaurant/profile/401982/reserve?restref=401982" target="_blank" rel="noopener"><span>Book City</span><span class="arr">→</span></a></div>
 </div>
@@ -117,5 +117,6 @@ const cd=document.querySelector('.count');if(cd){const tick=()=>{const n=new Dat
 // capacity picker
 const pk=document.querySelector('.picker');if(pk){const r=pk.querySelector('input'),o=pk.querySelector('output'),s=pk.querySelector('.sug');const f=()=>{const v=+r.value;o.textContent=v;let m;if(v<=8)m='<b>Book online.</b> Up to eight goes straight through OpenTable.';else if(v<=20)m='<b>Soho private dining room.</b> Behind the curtain, seats 20. Or a long table at City.';else if(v<=50)m='<b>City mezzanine.</b> Seats 50 with its own bar and staircase.';else if(v<=70)m='<b>City mezzanine, standing.</b> Seventy with the bar running.';else if(v<=190)m='<b>Whole of Soho.</b> About 190, fire and all.';else m='<b>Whole of City.</b> Up to 240 across both floors.';s.innerHTML=m};r.oninput=f;f()}
 })();
-</script></body>
+</script><script src="../assets/nye-popup.js" defer></script>
+</body>
 </html>
