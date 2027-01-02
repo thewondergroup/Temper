@@ -65,6 +65,8 @@ ErrorDocument 404 /404.html
     # ---- Not on the new site (temporary redirects, so they can be restored) ----
     # Taco Tuesday paused for the rest of 2026: restore taco-tuesday.html from git history and delete this line to bring it back
     RewriteRule ^taco-tuesday(-dev)?(\.html)?/?$ /whats-on [R=302,L]
+    # New Year's Eve 2026 page removed on 2 Jan 2027 (the page is in git history for next year)
+    RewriteRule ^new-years-eve(\.html)?/?$ /whats-on [R=302,L]
     RewriteRule ^(bbq|bar-bq-crabshack[a-z-]*|fonts)(\.html)?(/.*)?$ / [R=302,L]
     RewriteRule ^assets/(cs-[^/]+|temper-crabshack-menu\.pdf)(/.*)?$ / [R=302,L]
     RewriteRule ^cheap-eats/?$ /temper-soho [R=302,L]
